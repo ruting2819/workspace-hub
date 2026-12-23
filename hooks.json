@@ -1,0 +1,12 @@
+{
+  "auto-title-opt": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node scripts/session-start-title-hook.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

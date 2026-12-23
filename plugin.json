@@ -1,0 +1,18 @@
+{
+  "name": "workspace-hub",
+  "displayName": "Workspace Hub",
+  "version": "1.2.1",
+  "description": "Organize Antigravity projects with custom icons and tags, and visualize each conversation's content, touched files, tool usage, and token consumption.",
+  "author": {
+    "name": "Ruting",
+    "url": "https://github.com/ruting2819"
+  },
+  "repository": "https://github.com/ruting2819/workspace-hub",
+  "homepage": "https://github.com/ruting2819/workspace-hub#readme",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Workspace Hub 看板，查看所有项目与对话的 Token 消耗分布",
+    "帮我查看最近消耗 Token 最高的对话涉及了哪些文件和模型",
+    "打开 Workspace Hub 面板分析当前对话的内容轨迹与缓存命中率"
+  ]
+}

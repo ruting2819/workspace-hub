@@ -1,0 +1,15 @@
+# Personal runtime data & metadata caches (NEVER commit)
+.data/
+*.db
+*.sqlite
+*.log
+
+# Dependencies
+node_modules/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
