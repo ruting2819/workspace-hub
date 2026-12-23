@@ -29,35 +29,35 @@ When you work across 3–5 projects and dozens of AI conversations simultaneousl
 - **Fixed single-page viewport**: Smooth mouse-wheel zoom (`50%`–`350%`), drag-to-pan, and automatic filtering of empty system noise.
 - **Flexible filters**: Switch between `All / Unread / Latest`, and toggle weight metric between `Count` and `Tokens`.
 
-![Focus Flow Tree](./docs/screenshots/01-focus-flow.jpg)
+![Focus Flow Tree](./docs/screenshots/01-focus-flow-light.jpg)
 
 ### 2. 🪐 Timeline Orbit (Project Swimlanes & Compact Gantt)
 - **Three timeline layouts**: Toggle between `A Project Swimlanes`, `B Turn Depth`, and `C Compact Gantt`, plus `Dense Uniform` vs. `Linear` time scaling.
 - **Clear visual encoding**: Circle origin shows start time and turn count, bar length shows duration, and dashed rings/red dot badges highlight unread items without colliding with project colors.
 
-![Timeline Orbit - Project Swimlanes](./docs/screenshots/02-timeline-swimlanes.jpg)
-
-![Timeline Orbit - Compact Gantt](./docs/screenshots/03-timeline-gantt.jpg)
+![Timeline Orbit - Project Swimlanes](./docs/screenshots/02-timeline-swimlanes-light.jpg)
 
 ### 3. ⚡ Conversation Catch-up & 3-Track Subway Map
 - **Automatic 3-track clustering**: Splits long conversations into `🧭 Mainline`, `🛠️ Maintenance` (confirmations/execution/doc updates), and `🌿 Side-quests`.
 - **Horizontal subway map**: Renders each turn as a fixed-size hoverable square with instant preview below, plus one-click `📋 Mermaid` diagram copy.
 - **Focused drawer**: Keeps catch-up context on top while collapsing token/model/tool breakdowns and full timelines by default.
 
-![Catch-up Subway Map](./docs/screenshots/04-catchup-subway.png)
+![Catch-up Subway Map](./docs/screenshots/03-catchup-subway-light.png)
 
 ### 4. 📊 Grouped Token Treemap
 - **Chip-wafer treemap**: Allocates area proportionally by project and conversation token usage, visualizing the `In / Cache / Out` split at a glance.
 - **High-density filtering**: Switch between Treemap and List views, search by keyword, filter by model or tag, and inspect top-level KPIs (Total Tokens, Cache Hit Rate, Conversations, Total Turns).
 
-![Grouped Token Treemap](./docs/screenshots/05-token-treemap.png)
+![Grouped Token Treemap](./docs/screenshots/04-token-treemap-light.png)
 
 ### 5. 📁 Cross-Project File Box, Custom Icons & Progressive Break Alarm
 - **Cross-Project File Box**: Lists files touched across conversations with type and time-range filters, plus one-click **Reveal in Explorer** or **Open with default app**.
 - **Custom Project Identity**: 30 monochrome linear SVG icons (searchable in English & Chinese), 8-color palette, tags, and smart multi-level workspace grouping (outermost `.git` monorepo root detection + host `projectId` consensus).
 - **5-Stage Progressive Break Alarm** (Windows native always-on-top WPF popup): Each snooze escalates popup size and warning color (`448px` indigo → `750px` crimson + `SNOOZE xN`), resetting when marked done.
 
-![Cross-Project File Box](./docs/screenshots/06-filebox.png)
+![Cross-Project File Box](./docs/screenshots/05-filebox-light.png)
+
+![Break Reminder Settings](./docs/screenshots/06-break-reminder-light.png)
 
 ---
 

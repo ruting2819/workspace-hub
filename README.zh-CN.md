@@ -29,35 +29,35 @@
 - **一页固定视口**：支持鼠标滚轮无级缩放（`50%`–`350%`）与拖拽平移，自动过滤空系统对话噪点。
 - **多视图切换**：支持 `全部 / 仅待我看 / 最新消息` 过滤，以及 `按数量 / 按 Token` 权重切换。
 
-![聚焦流图](./docs/screenshots/01-focus-flow.jpg)
+![聚焦流图](./docs/screenshots/01-focus-flow-light.jpg)
 
 ### 2. 🪐 时间轨道（项目泳道 / 紧凑甘特）
 - **多视角时间轴**：支持 `A 项目泳道`、`B 深度(轮次)`、`C 紧凑甘特` 三种视图切换，以及「密集均匀化 / 纯线性」时间轴压缩模式。
 - **直观编码**：圆点起点反映对话发生时间与轮次，横条表示持续时长，虚线光环与红点角标区分「待看」状态而不冲突项目归属色。
 
-![时间轨道-项目泳道](./docs/screenshots/02-timeline-swimlanes.jpg)
-
-![时间轨道-紧凑甘特](./docs/screenshots/03-timeline-gantt.jpg)
+![时间轨道-项目泳道](./docs/screenshots/02-timeline-swimlanes-light.jpg)
 
 ### 3. ⚡ 前情回溯与三轨横向地铁图（主线 / 维护 / 副线）
 - **三轨自动分流**：内置启发式语义聚类，将长对话自动拆分为 `🧭 主线`、`🛠️ 维护`（确认/执行/文档维护）、`🌿 副线`（中途新想法）。
 - **横向固定方块地铁图**：每个轮次渲染为固定大小的可悬浮方块，悬浮下方即时预览该轮内容；支持一键复制 `📋 Mermaid` 流程图源码。
 - **精简抽屉**：前情回溯置顶，Token / 模型 / 工具消耗统计与完整时间线默认折叠，不干扰快速 Catch-up。
 
-![前情回溯与横向地铁图](./docs/screenshots/04-catchup-subway.png)
+![前情回溯与横向地铁图](./docs/screenshots/03-catchup-subway-light.png)
 
 ### 4. 📊 Token 消耗芯片体积图（Grouped Token Treemap）
 - **项目分组矩形树图**：按项目与对话实际 Token 消耗比例切分面积，直观识别高消耗对话与 `In / Cache / Out` 构成比例。
 - **高密度过滤**：支持芯片体积图 / 明细列表切换、关键词搜索、按模型与标签筛选，以及顶部 KPI 汇总（总消耗、缓存命中率、对话数、累计轮次）。
 
-![Token 消耗芯片体积图](./docs/screenshots/05-token-treemap.png)
+![Token 消耗芯片体积图](./docs/screenshots/04-token-treemap-light.png)
 
 ### 5. 📁 跨项目文件盒、项目自定义图标与渐进式离座闹钟
 - **📁 跨项目文件盒（FileBox）**：集中展示对话涉及的所有文件，支持按文件类型与时间范围过滤，以及一键「在资源管理器中定位」或「用系统默认软件打开」。
 - **项目自定义**：30 套单色线性 SVG 图标（支持中英文搜索）+ 8 色统一色板，标签与工作区路径白名单四级智能归类（支持单仓 `.git` 根目录识别与宿主 `projectId` 共识归类）。
 - **⏰ 5 级渐进式离座提醒闹钟**（Windows 原生 WPF 置顶弹窗）：点击「延后 5 分钟」次数越多，弹窗体积越大、颜色越红（`448px` 靛蓝 → `750px` 深绯红 + `SNOOZE xN`），点「已完成」自动重置。
 
-![跨项目文件盒](./docs/screenshots/06-filebox.png)
+![跨项目文件盒](./docs/screenshots/05-filebox-light.png)
+
+![离座提醒设置](./docs/screenshots/06-break-reminder-light.png)
 
 ---
 
